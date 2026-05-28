@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho
+Sustentabilidade em Ação</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #f1fff1, #e0ffe0);
+    color:#333;
+    line-height:1.6;
+    transition: all 0.3s ease;
+}
+
+header{
+    background: linear-gradient(90deg, #2e8b57, #3cb371);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+    border-bottom-left-radius: 50% 15%;
+    border-bottom-right-radius: 50% 15%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.card{
+    background: white;
+    padding:35px;
+    margin-bottom:30px;
+    border-radius:20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    color:#2e8b57;
+    margin-bottom:20px;
+    font-size:1.8rem;
+}
+
+.botao{
+    margin-top:20px;
+    padding:14px 28px;
+    border:none;
+    border-radius:12px;
+    background: linear-gradient(45deg, #3cb371, #2e8b57);
+    color:white;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.botao:hover{
+    background: linear-gradient(45deg, #2e8b57, #3cb371);
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+#linkVideo{
+    display:none;
+    margin-top:25px;
+    padding:25px;
+    background: #e8ffe8;
+    border-left: 6px solid #3cb371;
+    border-radius:15px;
+    animation:aparecer 0.8s ease-in-out;
+}
+
+#linkVideo p{
+    font-weight: bold;
+    margin-bottom:10px;
+}
+
+#linkVideo a{
+    color:#0066cc;
+    font-weight:bold;
+    text-decoration:none;
+    word-break:break-all;
+}
+
+#linkVideo a:hover{
+    text-decoration:underline;
+}
+
+footer{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    border-top-left-radius: 30% 15%;
+    border-top-right-radius: 30% 15%;
+    box-shadow: 0 -8px 20px rgba(0,0,0,0.2);
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Efeito de fundo animado leve */
+body::before{
+    content:'';
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 10%, transparent 10%) 0 0/20px 20px;
+    pointer-events:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌱 Agrinho</h1>
+<p>Educação e Meio Ambiente</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>Sobre o Agrinho</h2>
+
+<p>
+O Agrinho é uma iniciativa educativa que incentiva práticas sustentáveis,
+cidadania e cuidado com o meio ambiente, conectando a vida rural e urbana.
+</p>
+</div>
+
+<div class="card">
+<h2>Conceito de Sustentabilidade</h2>
+
+<p>
+Sustentabilidade é a prática de preservar os recursos naturais de forma responsável,
+garantindo qualidade de vida para as gerações futuras.
+</p>
+</div>
+
+<div class="card">
+<h2>Descubra Mais</h2>
+
+<p>
+Clique no botão abaixo para assistir a um vídeo explicativo sobre o projeto Agrinho.
+</p>
+
+<button class="botao" onclick="mostrarLink()">
+▶ Ver Link do Vídeo
+</button>
+
+<div id="linkVideo">
+
+<p>
+Acesse o vídeo pelo link abaixo:
+</p>
+
+<br>
+
+<a href="https://youtube.com/playlist?list=PLHXXZZu7Z7Yh18QRNt91kmOVGEzNYaZVt&si=rn9yXolxB0QlUd1g"
+target="_blank">
+
+https://youtube.com/playlist?list=PLHXXZZu7Z7Yh18QRNt91kmOVGEzNYaZVt&si=rn9yXolxB0QlUd1g
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>🌿 Projeto Agrinho 2026
+Educação e Sustentabilidade</p>
+</footer>
+<script>
+function mostrarLink() {
+    document.getElementById("linkVideo").style.display = "block";
+}
+</script>
+
+</body>
+</html>
